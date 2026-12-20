@@ -8,7 +8,7 @@ name = input("enter your name ")
 age = int(input("enter your age  "))
 address = input("enter your address ")
 print("________________________")
-print(f"your name is|{name}")
+print(f"your name is {name}")
 print(f"your age is {age}")
 print(f"your address is {address }")
 
